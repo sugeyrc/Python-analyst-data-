@@ -1,0 +1,26 @@
+Walter Lander
+Desarrollador de Software Independiente (2000–presente)4 años
+¿Para qué sirve que un programador conozca hoy en día cientos 
+de lenguajes de programación si en Python todo se logra?
+Una pregunta mejor y que no es falsa como la tuya, sería …
+
+¿Para que sirve aprender python, si hay cientos de cosas que no logra ?
+
+Aún así sería una pregunta estúpida, pero al menos no vamos contando bolas.
+
+Python es la bomba, nadie dice lo contrario, pero claro…
+
+no se puede usar dentro de un navegador web. (si ya, wasm blah blah)
+no sirve para hacer juegos (si ya, un pong blah blah)
+no se compila a si mismo (python no vale para hacer un python)
+no vale para hacer un sistema operativo
+no vale para hablar con hardware en tiempo real (si ya, con un attiny85)
+incluso en machine learning y en IA, que es donde se sale, necesita llamar
+a librerías compiladas porque aunque es el que orquesta el asunto, no toca
+ningún instrumento por si mismo (vamos, que no computa).
+los programas de diseño gráfico, edición de vídeo, procesadores de texto, 
+hojas de cálculo, motores gráficos, compresores, antivirus, escritorios 
+remotos, etc_etc, son cosas con las que Python no puede ni soñar (pero es
+que nadie lo inventó para esto).
+En fin, Python mola mucho, los que programan en Python molan mucho, 
+los que hacen preguntas para monetizar no molan nada !!
