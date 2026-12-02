@@ -1,0 +1,22 @@
+# --- Archivos de Python y caché ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Entornos virtuales ---
+venv/
+env/
+.venv/
+
+# --- Datos locales y personales de los scripts ---
+gastos.json
+agenda.json
+*.csv
+*.db
+*.sqlite3
+
+# --- Archivos de sistema y editores ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
